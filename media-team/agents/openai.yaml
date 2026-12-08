@@ -1,4 +1,4 @@
 interface:
-  display_name: "自媒体编导与运营团队"
-  short_description: "按需完成视频策划、标题口播、脚本拍剪、商业承接和运营复盘"
-  default_prompt: "用 $media-team 根据我的业务和素材完成本次视频任务，优先交付能直接用的内容。"
+  display_name: "自媒体视频编导"
+  short_description: "按业务目标完成 IP 策划、视频选题口播、分镜与制作交接"
+  default_prompt: "用 $media-team 根据我的业务和素材，写出可交给制作人员的短视频方案。"
